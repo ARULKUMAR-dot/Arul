@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<head>
+<style>
+    ul{
+        list-style-type:none;
+        width: 100%;
+        margin: 0;
+        padding:10px 12px;
+        border: #ccc;
+        overflow: hidden;
+        background-color: #2684;
+      }
+      li a{
+        display: rgb(131, 122, 213);
+        color:white;
+        padding:10PX 12px;
+        text-decoration:none;
+     }
+    .form-container {
+      background-color:white;
+      border-radius: 20px;
+      padding: 32px 32px;
+      width: 300px;
+      margin: 5px auto;
+      box-shadow: 0 0 10px rgba(172, 74, 74, 0.2)
+      }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 2px;
+    }
+    li a:hover{
+        background-color: lavender;
+        color: red;
+    }
+    input[type=text], select {
+        width: 100%;
+        padding: 12px 10px;
+        display: inline-block;
+        border: 0px solid #ccc;
+        border-radius:4px;
+        box-sizing: border-box;
+    }
+   input[type=password], select {
+       width:100%;
+       padding: 12px 10px;
+
+       display: inline-block;
+       border: 1px solid #ccc;
+       border-radius: 3px;
+       box-sizing: border-box;
+      }
+      input[type=text]:hover{background-color: #e2dca9;
+      }
+      input[type=password]:hover{background-color: #e2dca9;}
+      input[type=caoptch]:hover{background-color: #e2dca9;}
+     div {
+       border-radius: 50px;
+       padding: 20px;
+      }
+      input[type=submit] {
+     width: 50%;
+    background-color: #7a24c5;
+    color: white;
+  padding: 14px 20px;
+  margin: 8px 10PX;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+  input[type=submit]:hover {
+  background-color: #680a6b;
+}
+input[type=reset] {
+  width:30%;
+  background-color: #7610c9;
+  color: white;
+  padding: 14px 10px;
+  margin: 8px 0px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+} 
+input[type=reset]:hover {
+  background-color: #bc26c1;
+}
+label{
+    font-size: medium;
+}
+b{
+  float:right;
+}
+</style>
+<body style="background-image: url(vestrahorn-mountains-stokksnes-iceland.jpg);" >
+    <center style="color: #eeedf3"><h1 style="background-color:#758085;">EMPLOYEES PROVIDET FUND ORGANISATION </h1></center>
+    <div class="form-group">
+      <input type="text" name="search" placeholder="search">
+    </div>
+    </div>
+    <ul>
+    <li><a href="home">HOME</a></li><br>
+    <li><a href="possbook">POSSBOOK</a> </li><br>
+    <li><a href="about">ABOUT</a></li><br>
+    <li><a href="kyc">KYC</a></li>
+   </ul><br>
+    <center><b>EPFO ranks among the globe's premier Social Security Organizations,distinguished by its vast clientele and the magnitude of financial transactions it manages. <br>At present it maintains 29.88 crore accounts (Annual Report 2022-23) pertaining to its members.The inception of the Employees' Provident Fund dates back to the enactment of the Employees' Provident Funds Ordinance on November 15, 1951, which was subsequently replaced by the Employees' Provident Funds Act of 1952. This legislative journey began with the introduction of the Employees' Provident Funds Bill in Parliament as Bill Number 15 of 1952, aimed at establishing provident funds for employees across factories and other establishments. Over time, this legislation evolved into the Employees' Provident Funds & Miscellaneous Provisions Act of 1952, applicable nationwide in India.</b></center>
+   <br><hr>
+   <div class="form-container">
+      <form style="background-color:#758085;">
+      
+        <div class="form-group" >
+           <label for="taxt">LOG IN:</label>
+           <input type="text"  placeholder="  USER ID" id="LOG IN">
+        </div>
+        <div class="form- group">
+           <label for="password">PASSWORD:</label>
+          <input type="password" id="pwd" name="pwd" placeholder="USER POSSWORD">
+        </div>
+        <b>
+        <a href="forgot passsword">forgot password?</a> </b>
+        <div class="form-group">
+          <label type="text">CAPTCH</label><br>
+          <input type="ENTER CAPTCH" placeholder="CAPTCH">
+       </div>
+          <input type="submit" placeholder="SUBMIT">
+          <input type="reset" placeholder="RESET">   
+     </form>
+    </div>
+</body>  
+</head> 
